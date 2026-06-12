@@ -3,7 +3,7 @@ can make it faster by switching to step step
 
 need a clear early lead to exit to rock step
 
-can start off like a [[basket-case]], but keep spinning round together building [[momentum]] until you let the follow unwind to open
+can start off like a [[basket-case]], but keep spinning round together building [[momentum]] until you let the follow unwind to open. also fun in sweetheart or anything like that, but need to work on my footwork so it doesn't look wack!
 
 [[rotational]]
 

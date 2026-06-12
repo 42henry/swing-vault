@@ -1,0 +1,1 @@
+do it! with the music, with your partner! slides, footwork variations, pauses, fast vs slow, spins and walks solo jazz etc etc etc.

@@ -1,0 +1,1 @@
+after a [[circle]], stop the momentum dead, and touch the floor with your left hand, then send them out.
