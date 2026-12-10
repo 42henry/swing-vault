@@ -1,0 +1,1 @@
+in single shag, do [[lunges]] on the slows, then make it rotational by sweeping the foot round. easier to start sweeping away from the follow rather than into them!

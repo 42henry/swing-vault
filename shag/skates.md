@@ -1,0 +1,3 @@
+on the second quick, get lower, then go "up up up squat" one way, then the other way, on one foot! keep the nice shag rib cage stretch clean to help with leading, and be very clear with your crouch/squat that preps, indicating clearly and early that you are going to skate now, and if you are in skates, that you are also changing direction!
+
+can go nicely into [[sliding door]] by doing a "up up up squat" as per normal, but then lead goes "sike!" and starts skating the opposite direction to what they lead the follow to go!

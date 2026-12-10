@@ -1,0 +1,1 @@
+open pos, both hands connected, like a [[tuck turn]] but keep both hands connected and lead moves in such a way as to keep the follow's shoulders from breaking. commonly lead into a jump/squat/hold break.

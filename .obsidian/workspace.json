@@ -4,24 +4,361 @@
     "type": "split",
     "children": [
       {
-        "id": "7fcd2568e6dac242",
+        "id": "f959a02e35ec7a98",
         "type": "tabs",
         "children": [
           {
-            "id": "e28d902d86c03fb5",
+            "id": "35b1aa8eaba3ec49",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "TODO.md",
+                "file": "README.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "TODO"
+              "title": "README"
+            }
+          },
+          {
+            "id": "94bddeefe6c13019",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "shag/fishy.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "fishy"
+            }
+          },
+          {
+            "id": "b412300f0dbf262d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "shag/camel stomp.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "camel stomp"
+            }
+          },
+          {
+            "id": "0d7445f1fa7f4272",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "shag/oompas.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "oompas"
+            }
+          },
+          {
+            "id": "42530c49e0541fea",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "shag/tuck turn.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "tuck turn"
+            }
+          },
+          {
+            "id": "0b1903ad2ec8b0ed",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "shag/redirect turns.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "redirect turns"
+            }
+          },
+          {
+            "id": "75c1d16bd624f592",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "shag/pass bys.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "pass bys"
+            }
+          },
+          {
+            "id": "1e537ef6ab586d79",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "shag/crazy sugar pushes.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "crazy sugar pushes"
+            }
+          },
+          {
+            "id": "ab6ed04dcb38984c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "shag/shag out.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "shag out"
+            }
+          },
+          {
+            "id": "1169cc92d7633736",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "shag/shag out.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "shag out"
+            }
+          },
+          {
+            "id": "6ffa76edef238d1d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "shag/tips.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "tips"
+            }
+          },
+          {
+            "id": "1abb1cc4899d967f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "shag/sailor kicks.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "sailor kicks"
+            }
+          },
+          {
+            "id": "dda9962fb07a10e9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "shag/quick squat.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "quick squat"
+            }
+          },
+          {
+            "id": "2fea615304abc153",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "shag/tandem.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "tandem"
+            }
+          },
+          {
+            "id": "8c35f1cc0b4a6c17",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "shag/skates.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "skates"
+            }
+          },
+          {
+            "id": "660f49e5f9e92025",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "README.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "README"
+            }
+          },
+          {
+            "id": "f4317344b66da3d5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "shag/camel hops.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "camel hops"
+            }
+          },
+          {
+            "id": "43b86a80992c27fb",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "shag/superman.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "superman"
+            }
+          },
+          {
+            "id": "3f1de9f6ca7c4896",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "shag/collegiate kicks.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "collegiate kicks"
+            }
+          },
+          {
+            "id": "cc241ed27a8166fc",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "shag/rescue banana.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "rescue banana"
+            }
+          },
+          {
+            "id": "b973363b51dba0a6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "shag/franky 6 orbits.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "franky 6 orbits"
+            }
+          },
+          {
+            "id": "c77b3022df5d84cf",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "shag/collegiate kicks.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "collegiate kicks"
+            }
+          },
+          {
+            "id": "e881c65ae7be6cf1",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "shag/shag out.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "shag out"
+            }
+          },
+          {
+            "id": "105d971df3f33513",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "shag/quick squat.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "quick squat"
+            }
+          },
+          {
+            "id": "d71dd6987b4aa022",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "lindy/herb-tom.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "herb-tom"
             }
           }
-        ]
+        ],
+        "currentTab": 24
       }
     ],
     "direction": "vertical"
@@ -41,7 +378,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "Files"
@@ -183,33 +522,37 @@
       "bases:Create new base": false
     }
   },
-  "active": "e28d902d86c03fb5",
+  "active": "d71dd6987b4aa022",
   "lastOpenFiles": [
-    "pass-by.md",
-    "frankie-6.md",
-    "barrel-spin.md",
-    "baby-scorpion.md",
-    "around-the-world.md",
-    "superman.md",
-    "tandem.md",
-    "chase-to-tandem.md",
-    "tandom.md",
-    "TODO.md",
-    "whip.md",
-    "tuck-turn.md",
-    "tuck-turn-bring-in.md",
-    "touch-the-floor.md",
-    "tips.md",
-    "swivel-circle.md",
-    "switch.md",
-    "swing-out.md",
-    "sweetheart.md",
-    "solo-jazz.md",
-    "sailor-kicks.md",
-    "sack-of-potatoes.md",
-    "roundabout.md",
-    "bring-in-fast-spin.md",
-    "sugar-push.md",
-    "rob-tina-spin.md"
+    "shag/crazy sugar pushes.md",
+    "shag/tips.md",
+    "shag/camel hops.md",
+    "shag/lunges.md",
+    "shag/quick squat.md",
+    "shag/single shag lunge circle.md",
+    "shag/shag out.md",
+    "lindy/dual orbits.md",
+    "shag/dual orbits.md",
+    "shag/collegiate kicks.md",
+    "shag/redirect turns.md",
+    "shag/tuck turn.md",
+    "shag/tuck turn trap.md",
+    "shag/franky 6 orbits.md",
+    "shag/rescue banana.md",
+    "shag/superman.md",
+    "shag/tandem.md",
+    "shag/sliding door.md",
+    "shag/sailor kicks.md",
+    "shag/skates.md",
+    "shag/pass bys.md",
+    "shag/oompas.md",
+    "shag/fishy.md",
+    "shag/camel stomp.md",
+    "shag/classic shag break.md",
+    "README.md",
+    "Untitled",
+    "bal",
+    "shag",
+    "lindy"
   ]
 }

@@ -1,0 +1,2 @@
+slow, slow, slow, slow. keep one leg out in front, toe pointed down, squatting a bit on the other leg. in closed, the follow usually moves their leg back while the lead moves their leg forward, creating a cool illusion that the follow is completely resting on the lead!
+[[break]]

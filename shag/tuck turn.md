@@ -1,0 +1,2 @@
+shag tends to have a quicker turn! also tend to use hand on the back a bit more to guide it! can also do an extra turn with an extra quick quick while the lead stands there doing oompas, cleaning out the peanut butter jar.
+[[rotational]]

@@ -1,0 +1,1 @@
+from closed, send out behind the back horizontally along, catching left to right, and use tension to bounce and go side to side (follow moving horizontally to other side of lead, only stopping when lead then catches right to left, etc) like sliding doors!
