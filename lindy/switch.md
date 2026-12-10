@@ -2,7 +2,11 @@
 
 [[frankie-6]] to quick spin instead of dip switch sides
 
-[[swing-out]] on 3 and 4 grab them early and swing them out instead
+[[swing-out]] on 3 and 4 grab them early and swing them out instead. or swing out easy turn, end up on their right.
+
+[[tandem]] spin into reverse tandem?
+
+[[circle]] as you go round switch sides hehe
 
 hip bump to switch somehow
 

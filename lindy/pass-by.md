@@ -33,7 +33,7 @@ idk wei:
 pass by leader goes under arch, leave their hand on your shoulder
 then use your shoulder hand connection to pull them for another pass by
 then catch their arm with your arm elbow to elbow and guide a spin
- - [[TODO]] can this go into a [[swing-out]]
+ - [[lindy/TODO]] can this go into a [[swing-out]]
 
 from closed send out but keep hand on back then guide them to your right side to open
 
