@@ -1,0 +1,1 @@
+left to left connection, outside spin follow into closed by draping their arm over your shoulder. v smoooooth

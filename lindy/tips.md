@@ -25,3 +25,5 @@ lead slightly ahead to anticipate the move
 follow the momentum of you both
 
 listen to the follow's ideas
+
+plan some moves ahead when leading, but always let the song take the guiding flow for timing, styling, and what move comes next.

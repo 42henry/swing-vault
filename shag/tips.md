@@ -6,3 +6,5 @@ for single shag, and some other moves, it's helpful to exaggerate the arm's fram
 
 don't raise or lower your hands unless necessary - keep them wherever the frame for that move most comfortably wants them to avoid muffled leading.
 strong leading like hugging your partner is required for many moves in shag
+
+plan some moves ahead when leading, but always let the song take the guiding flow for timing, styling, and what move comes next.

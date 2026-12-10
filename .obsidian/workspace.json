@@ -4,20 +4,137 @@
     "type": "split",
     "children": [
       {
-        "id": "f1102050fe7d427c",
+        "id": "5ffe7d2b30d75cb5",
         "type": "tabs",
         "children": [
           {
-            "id": "55ac7edd7d808920",
+            "id": "52994dd89a7a29f9",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
+              "type": "markdown",
+              "state": {
+                "file": "lindy/swing-out.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "swing-out"
+            }
+          },
+          {
+            "id": "ad0d0ec4e3647f74",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "shag/sailor knot.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "sailor knot"
+            }
+          },
+          {
+            "id": "39e830de1c0b806c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "lindy/tips.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "tips"
+            }
+          },
+          {
+            "id": "85c6dcc1031e58ad",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "lindy/tips.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "tips"
+            }
+          },
+          {
+            "id": "35d3c5ba1e133489",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "shag/fun-combos.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "fun-combos"
+            }
+          },
+          {
+            "id": "d11af344e9bad0f7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "lindy/funny-old-man.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "funny-old-man"
+            }
+          },
+          {
+            "id": "746c6d8abacee994",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Move-Ideas.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Move-Ideas"
+            }
+          },
+          {
+            "id": "e0fdf594f4204a19",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "lindy/CURRENTLY_PRACTICING.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "CURRENTLY_PRACTICING"
+            }
+          },
+          {
+            "id": "671fcaafde473d1e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Move-Ideas.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Move-Ideas"
             }
           }
-        ]
+        ],
+        "currentTab": 8
       }
     ],
     "direction": "vertical"
@@ -181,34 +298,34 @@
       "bases:Create new base": false
     }
   },
-  "active": "55ac7edd7d808920",
+  "active": "671fcaafde473d1e",
   "lastOpenFiles": [
+    "lindy/musicality.md",
+    "Move-Ideas.md",
     "README.md",
-    "lindy/CURRENTLY_PRACTICING.md",
-    "lindy/dip.md",
     "TODO.md",
-    "lindy/switch.md",
-    "lindy/herb-tom.md",
-    "shag/quick squat.md",
-    "shag/shag out.md",
-    "shag/collegiate kicks.md",
-    "shag/franky 6 orbits.md",
-    "shag/rescue banana.md",
-    "shag/superman.md",
-    "shag/camel hops.md",
-    "shag/skates.md",
-    "shag/tandem.md",
-    "shag/sailor kicks.md",
+    "shag/SHAG PRACTICING.md",
+    "lindy/CURRENTLY_PRACTICING.md",
+    "lindy/bring-in-fast-spin.md",
+    "lindy/you-spin-i-spin.md",
+    "lindy/sugar-push.md",
+    "lindy/funny-old-man.md",
+    "shag/fun-combos.md",
+    "lindy/footwork-variations.md",
+    "lindy/pop-turn.md",
+    "lindy/tips.md",
     "shag/tips.md",
-    "shag/crazy sugar pushes.md",
-    "shag/pass bys.md",
-    "shag/redirect turns.md",
-    "shag/tuck turn.md",
-    "shag/oompas.md",
-    "shag/camel stomp.md",
+    "shag/comb.md",
+    "lindy/comb.md",
+    "shag/sailor knot.md",
+    "lindy/swing-out.md",
     "shag/fishy.md",
-    "shag/lunges.md",
-    "shag/single shag lunge circle.md",
+    "shag/franky 6 orbits.md",
+    "shag/camel hops.md",
+    "lindy/dual orbits.md",
+    "aerial.md",
+    "lindy/dip.md",
+    "basic-dip.md",
     "Untitled",
     "bal",
     "shag",

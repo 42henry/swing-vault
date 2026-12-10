@@ -1,10 +1,10 @@
 
-[[JP-and-Michelle]] thing where u end up draping arm over shoulder
+[[you-spin-i-spin]]
 
 [[call-and-response]]
 
 [[bring-in-fast-spin]]
 
-[[herb-tom]]
+[[lindy/dual orbits|dual orbits]]
 
-[[circle]] from closed with tuck turn variations
+[[funny-old-man]]

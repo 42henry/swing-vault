@@ -1,0 +1,1 @@
+right to right open, travel to right side of follow and connect with their left hand as well. can then do a [[shag/dual orbits]] type beat and can do a nice exit into [[lindy/comb]]

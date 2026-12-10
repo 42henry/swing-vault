@@ -21,6 +21,7 @@ reverse swing out - just spin in other direction
 easy spin out:
  - keep hand on back, dont connect other hand, and guide follow to spin around
  - can chain this to the 3 and 4 connection of another swing out
+ - can also spin yourself round and catch them into closed, hard tho!
 
 fast lead spin out:
  - do one normal swing out

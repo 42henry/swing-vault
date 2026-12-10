@@ -1,0 +1,1 @@
+open pos, do almost a swing out but don't catch on 3 and 4, just force a stop by using their frame to build rotational momentum as they pass by, stopping on 5 and 6, you then spin yourself and keep hand connection strong to then spin them after on the 7 and 8. [[momentum]]
