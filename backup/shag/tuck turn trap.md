@@ -1,0 +1,1 @@
+[[tuck turn]] but keep the left hand connected, so the follow gets wound up in their own arm. step forward a bit and offer right hand connection too. then on the quick quick, step back and suggest follow goes right, which can lead into a nice stretch on the slow to go into a [[shag out]]!

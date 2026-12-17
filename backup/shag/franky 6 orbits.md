@@ -1,0 +1,3 @@
+franky  6, then lead the follow to go right on the quick quick, stepping back a bit to allow them to go in front and to your right. then catch follows right arm with your right arm, but hook their biscep, dont attempt to reach their hand as its too far away. then, on the second slow, tilt them in toward you a bit, so that on the quick quick you disconnect left hand, keep right connection and spin them outward, behind you, and to your left. you want to step forward to allow them to go behind you and to your left, back into the original franky pos!
+
+can go nicely into a comb the hair typa move!
