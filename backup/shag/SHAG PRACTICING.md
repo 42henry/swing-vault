@@ -6,3 +6,5 @@
 [[lunges]] especially in closed
 [[quick squat]]
 [[single shag lunge circle]]
+
+i want to figure out the super quicks shag out footwork var
