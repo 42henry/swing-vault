@@ -5,3 +5,10 @@ https://www.youtube.com/watch?v=OHx4-mjKWgQ recreate these dances and film it! e
 
 cool moves:
 https://www.youtube.com/shorts/2rHOPyHo8tc
+https://www.youtube.com/shorts/iJp_lohIIYY
+https://www.youtube.com/shorts/a2UoYDH3pG0
+https://www.youtube.com/shorts/m3KIjI7sUzk
+https://www.youtube.com/shorts/hd69sw-VQfA
+https://www.youtube.com/shorts/69VVxjgTspY
+https://www.youtube.com/shorts/JhczVvr36P4
+https://www.youtube.com/shorts/mGojVaHMESI
