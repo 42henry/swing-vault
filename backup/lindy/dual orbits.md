@@ -1,0 +1,2 @@
+side by side, build tension then hop hop round to the other side of your follow. when you get there, use pressure on the follows back to stop your momentum, and build their momentum, until you release it to guide them back round to the original spot. can chain these ;)
+[[rotational]]

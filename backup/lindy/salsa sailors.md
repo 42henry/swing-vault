@@ -1,0 +1,1 @@
+open pos, two hands, into [[basket-case]] on the left like [[sweetheart square]] but do the classic bring the basked round to your left, then back round to your right and spin round into [[sailor-kicks]]. To be extra cheeky, you can go back round into basket case again :P

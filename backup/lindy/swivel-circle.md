@@ -1,0 +1,3 @@
+ - keep rotational momentum and tension in hand connection strong when entering final open pos of [[swing-out]] or similar move
+ - follow footwork can be swivels, hand behind the ear, one arm out
+ - lead can crouch and do alternate knee in as they step round, or tackyanis

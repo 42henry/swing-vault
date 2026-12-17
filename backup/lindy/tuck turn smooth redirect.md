@@ -1,0 +1,1 @@
+[[tuck-turn]] on the spot, when the follow rock steps, block their right bicep with your hand, forcing them to spin on the spot again, while doing this, turn out left, and spin around follow and catch them into anything you want.

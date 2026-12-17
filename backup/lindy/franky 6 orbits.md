@@ -1,0 +1,1 @@
+frankie 6, tuck turn follow to your right hand side, catch your right arm into their elbow crease, then lead an on the spot tuck turn for them, but keep your right hand in their arm and slide it down back into frankie 6 by moving to their right side as they spin. pro tip - do not give too much force on their elbow as it sucks.

@@ -1,0 +1,1 @@
+right across left, left back, right across, left forward and repeat. feet trace out a square on the floor.

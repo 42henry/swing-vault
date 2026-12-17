@@ -1,0 +1,1 @@
+right to right open, bring follow into sweet heart but on your left hand side, and keep the momentum going across so you both step right leg across left leg, keep strong frame and go into [[square steps]]
